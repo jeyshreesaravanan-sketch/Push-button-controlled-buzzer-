@@ -133,8 +133,8 @@ void main(void)
 |---|---:|---:|---|
 | Released | LOW | LOW | OFF |
 | Pressed | HIGH | HIGH | ON |
-<img width="910" height="549" alt="image" src="https://github.com/user-attachments/assets/4b599a46-298e-4765-b1a5-d47d05217a87" />
-<img width="936" height="549" alt="image" src="https://github.com/user-attachments/assets/6ac29b4d-a159-4c7a-af97-b61482663b60" />
+<img width="998" height="915" alt="WhatsApp Image 2026-12-03 at 10 22 16 AM" src="https://github.com/user-attachments/assets/1e6f8f4f-c39c-4056-88d3-655f238ec695" />
+
 
 ## Applications
 
